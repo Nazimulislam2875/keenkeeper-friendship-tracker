@@ -1,0 +1,107 @@
+.stats-page {
+  width: min(100%, 800px);
+  margin: 0 auto;
+}
+
+.stats-page__title {
+  margin: 0 0 20px;
+  color: var(--color-ink);
+  font-size: clamp(30px, 4vw, 40px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+
+.stats-chart {
+  padding: 20px 22px 22px;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.stats-chart__title {
+  margin: 0;
+  color: var(--color-forest);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.stats-chart__plot {
+  width: 100%;
+  height: 280px;
+  margin-top: 4px;
+}
+
+.stats-chart__legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 28px;
+  margin: 8px 0 0;
+  padding: 0;
+  color: var(--color-muted);
+  font-size: 13px;
+  list-style: none;
+}
+
+.stats-chart__legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.stats-chart__legend-dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+}
+
+.stats-chart__legend-item strong {
+  margin-left: 1px;
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+.stats-chart__empty {
+  display: flex;
+  min-height: 280px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  color: var(--color-muted);
+  text-align: center;
+}
+
+.stats-chart__empty-mark {
+  color: #a7b9ae;
+  font-size: 38px;
+  line-height: 1;
+}
+
+.stats-chart__empty p {
+  margin: 14px 0 0;
+  color: var(--color-ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.stats-chart__empty > span:last-child {
+  margin-top: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 640px) {
+  .stats-page__title { margin-bottom: 18px; font-size: 32px; }
+  .stats-chart { padding: 19px 16px 21px; }
+  .stats-chart__title { font-size: 16px; }
+  .stats-chart__plot { height: 230px; margin-top: 2px; }
+  .stats-chart__legend { gap: 10px 18px; font-size: 12px; }
+  .stats-chart__empty { min-height: 230px; padding: 16px; }
+}

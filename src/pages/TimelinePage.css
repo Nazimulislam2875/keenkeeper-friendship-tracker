@@ -1,0 +1,136 @@
+.timeline-page {
+  width: min(100%, 900px);
+  margin: 0 auto;
+}
+
+.timeline-page__title {
+  margin: 0 0 24px;
+  color: var(--color-ink);
+  font-size: clamp(30px, 4vw, 40px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+
+.timeline-page__controls {
+  position: relative;
+  width: min(250px, 100%);
+  margin-bottom: 18px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.timeline-page__filter {
+  width: 100%;
+  min-height: 40px;
+  appearance: none;
+  padding: 0 42px 0 13px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  outline: none;
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  color: var(--color-muted);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.timeline-page__filter:focus-visible {
+  border-color: #9fb7aa;
+  outline: 3px solid rgb(36 77 63 / 18%);
+  outline-offset: 1px;
+}
+
+.timeline-page__filter-chevron {
+  position: absolute;
+  top: 50%;
+  right: 13px;
+  width: 18px;
+  height: 18px;
+  color: #8792a0;
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+
+.timeline-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline-card {
+  display: flex;
+  min-height: 66px;
+  align-items: center;
+  gap: 13px;
+  padding: 10px 13px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.timeline-card__icon {
+  display: block;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  object-fit: contain;
+}
+
+.timeline-card__content { min-width: 0; }
+
+.timeline-card__title {
+  margin: 0;
+  color: var(--color-forest);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.timeline-card__type { color: var(--color-forest); }
+.timeline-card__friend { color: var(--color-muted); font-weight: 500; }
+
+.timeline-card__date {
+  display: block;
+  margin-top: 2px;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.timeline-page__empty {
+  display: grid;
+  min-height: 150px;
+  place-items: center;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  color: var(--color-muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .timeline-page__title { margin-bottom: 20px; font-size: 32px; }
+  .timeline-page__controls { width: 100%; margin-bottom: 14px; }
+  .timeline-list { gap: 10px; }
+  .timeline-card { min-height: 68px; gap: 12px; padding: 11px 12px; }
+  .timeline-card__icon { width: 29px; height: 29px; flex-basis: 29px; }
+  .timeline-card__title { font-size: 14px; }
+  .timeline-card__date { font-size: 12px; }
+}

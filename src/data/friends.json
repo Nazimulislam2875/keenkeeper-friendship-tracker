@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Alex Morgan",
+    "picture": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=240&h=240&q=80",
+    "email": "alex.morgan@example.com",
+    "days_since_contact": 3,
+    "status": "on-track",
+    "tags": ["college", "hiking"],
+    "bio": "We met during orientation and still plan a trail walk whenever our schedules line up.",
+    "goal": 14,
+    "next_due_date": "2026-12-18"
+  },
+  {
+    "id": 2,
+    "name": "Priya Shah",
+    "picture": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=240&h=240&q=80",
+    "email": "priya.shah@example.com",
+    "days_since_contact": 13,
+    "status": "almost due",
+    "tags": ["family friend", "cooking"],
+    "bio": "A longtime family friend who loves swapping recipes and hosting relaxed Sunday lunches.",
+    "goal": 14,
+    "next_due_date": "2026-12-08"
+  },
+  {
+    "id": 3,
+    "name": "Daniel Kim",
+    "picture": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=240&h=240&q=80",
+    "email": "daniel.kim@example.com",
+    "days_since_contact": 22,
+    "status": "overdue",
+    "tags": ["work", "music"],
+    "bio": "A former teammate who introduced me to live jazz and still sends great concert recommendations.",
+    "goal": 14,
+    "next_due_date": "2026-11-29"
+  },
+  {
+    "id": 4,
+    "name": "Sofia Martinez",
+    "picture": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=240&h=240&q=80",
+    "email": "sofia.martinez@example.com",
+    "days_since_contact": 8,
+    "status": "on-track",
+    "tags": ["book club", "travel"],
+    "bio": "We met at a neighborhood book club and trade travel notes between monthly meetings.",
+    "goal": 14,
+    "next_due_date": "2026-12-13"
+  },
+  {
+    "id": 5,
+    "name": "Jamal Carter",
+    "picture": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=240&h=240&q=80",
+    "email": "jamal.carter@example.com",
+    "days_since_contact": 31,
+    "status": "overdue",
+    "tags": ["neighborhood", "basketball"],
+    "bio": "A neighbor and longtime pickup basketball teammate who always brings extra energy to the court.",
+    "goal": 30,
+    "next_due_date": "2026-12-06"
+  },
+  {
+    "id": 6,
+    "name": "Mei Tan",
+    "picture": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=240&h=240&q=80",
+    "email": "mei.tan@example.com",
+    "days_since_contact": 26,
+    "status": "almost due",
+    "tags": ["design", "coffee"],
+    "bio": "A thoughtful designer friend who spots lovely little cafés and has an eye for good typography.",
+    "goal": 30,
+    "next_due_date": "2026-12-11"
+  },
+  {
+    "id": 7,
+    "name": "Olivia Bennett",
+    "picture": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=240&h=240&q=80",
+    "email": "olivia.bennett@example.com",
+    "days_since_contact": 5,
+    "status": "almost due",
+    "tags": ["university", "gardening"],
+    "bio": "A university friend who shares practical gardening tips and celebrates every new bloom.",
+    "goal": 7,
+    "next_due_date": "2026-12-09"
+  },
+  {
+    "id": 8,
+    "name": "Noah Williams",
+    "picture": "https://images.unsplash.com/photo-1504593811423-6dd665756598?auto=format&fit=crop&w=240&h=240&q=80",
+    "email": "noah.williams@example.com",
+    "days_since_contact": 18,
+    "status": "almost due",
+    "tags": ["cycling", "old friends"],
+    "bio": "An old friend from our cycling group who knows the best quiet routes around town.",
+    "goal": 21,
+    "next_due_date": "2026-12-10"
+  }
+]
